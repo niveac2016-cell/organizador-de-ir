@@ -30,6 +30,7 @@ Planilha em Excel para **organizar os dados da Declaração de Imposto de Renda 
 2. Abra no Microsoft Excel.
 3. Preencha as abas na ordem **TITULAR → INFORMES → NOTAS**, usando os botões de navegação.
 4. Use os dados organizados na hora de preencher o programa da Receita Federal.
+5. 💡 Ao abrir o arquivo, clique em Habilitar Edição na barra amarela do Excel para que os botões de navegação funcionem.
 
 ## 🛠️ Tecnologias
 
